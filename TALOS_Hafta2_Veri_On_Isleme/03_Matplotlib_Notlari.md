@@ -12,7 +12,7 @@
 - Ama veriyi **Matplotlib** ile çizgi grafiğine döktüğünde, düz giden çizginin bir anda tavana fırladığını milisaniyede fark edersin.
     
 
-Kısacası: **NumPy ile hesaplarız, Pandas ile düzenleriz, Matplotlib ile veriye gözümüzle bakarız.** (Ayrıca bu notta kod çıktıları grafik olduğu için, Colab'da oluşan grafiklerin ekran görüntüsünü alıp doğrudan Obsidian notuna sürükleyip bırakman hem harika görünür hem de 4 sayfa şartını çok rahat doldurur.)
+Kısacası: **NumPy ile hesaplarız, Pandas ile düzenleriz, Matplotlib ile veriye gözümüzle bakarız.**
 ## 2. Temel Fonksiyonlar ve Yapılar
 
 #### 1. `Figure` ve `Axes` Mantığı (Tuval ve Resim Çerçevesi)
