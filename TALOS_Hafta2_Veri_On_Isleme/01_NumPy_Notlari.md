@@ -8,7 +8,6 @@
 ---
 
 ## 2. Temel Fonksiyonlar ve Yapılar
-*(Ödev listesindeki her bir fonksiyon için açıklama + kendi yazdığınız kod bloğu + kodun çıktısı eklenecek)*
 
 # 1. ndarray Oluşturma
 
